@@ -6,7 +6,7 @@
 	},
 	"id": "raydeeux.forceplatformerbuttonsinclassic",
 	"name": "ForcePlatformerButtonsInClassic",
-	"version": "v1.0.3",
+	"version": "v1.0.4",
 	"developer": "RayDeeUx",
 	"description": "Enables L/R controls in Classic levels that listen for them.",
 	"repository": "https://codeberg.org/RayDeeUx/ForcePlatformerButtonsInClassic",
@@ -31,7 +31,8 @@
 		}
 	},
 	"dependencies": {
-		"raydeeux.harkenplatformerinputseverywhere": ">=1.0.1"
+		"raydeeux.harkenplatformerinputseverywhere": ">=1.0.1",
+		"ninxout.options_api": ">=1.0.1"
 	},
 	"issues": {
 		"url": "https://discord.com/channels/911701438269386882/1205523212444639292",
